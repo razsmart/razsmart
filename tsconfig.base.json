@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "customConditions": ["@razsmart/source"],
+    "paths": {
+      "@razsmart/shared/telemetry": ["libs/shared/telemetry/src/index.ts"],
+      "@razsmart/shared/types": ["libs/shared/types/src/index.ts"],
+      "@razsmart/tools": ["libs/tools/src/index.ts"]
+    }
+  }
+}

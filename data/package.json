@@ -1,0 +1,11 @@
+{
+  "name": "csv-sampler-script",
+  "version": "1.0.0",
+  "description": "Script para crear muestras de archivos CSV grandes.",
+  "main": "process.js",
+  "scripts": {
+    "start": "node process.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

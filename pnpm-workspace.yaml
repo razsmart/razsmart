@@ -1,0 +1,7 @@
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - '@prisma/client'
+  - '@swc/core'
+  - core-js-pure
+  - esbuild
+  - nx
