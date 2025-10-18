@@ -3,6 +3,7 @@
 # Entorno y Dependencias
 # ---------------------------------
 node_modules/
+.nx
 .env
 .env.*
 !.env.example
