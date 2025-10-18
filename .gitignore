@@ -1,44 +1,51 @@
-# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# RUTA: .gitignore
 
-# compiled output
-dist
-tmp
-out-tsc
+# Entorno y Dependencias
+# ---------------------------------
+node_modules/
+.env
+.env.*
+!.env.example
+pnpm-lock.yaml
+package-lock.json
+npm-debug.log*
+pnpm-debug.log*
 
-# dependencies
-node_modules
+# Artefactos de Build y Caché de NX
+# ---------------------------------
+dist/
+tmp/
+.nx/cache/
 
-# IDEs and editors
-/.idea
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-# misc
-/.sass-cache
-/connect.lock
-/coverage
-/libpeerconnection.log
-npm-debug.log
-yarn-error.log
-testem.log
-/typings
-
-# System Files
+# Configuración de Editores y SO
+# ---------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
 .DS_Store
 Thumbs.db
 
-.nx/cache
-.nx/workspace-data
-.cursor/rules/nx-rules.mdc
-.github/instructions/nx.instructions.md
+# Logs y Reportes Generados
+# ---------------------------------
+logs/
+*.log
+error.log
+coverage/
+reports/
+
+# Supabase Local (Archivos sensibles y generados)
+# ---------------------------------
+supabase/.temp/
+supabase/volumes/
+supabase/.db/
+
+# Prisma
+# ---------------------------------
+# No ignoramos 'schema.prisma', ya que es parte del código fuente.
+# Pero si tuvieras una base de datos local de SQLite, la ignorarías:
+# prisma/*.db

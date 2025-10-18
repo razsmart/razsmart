@@ -1,0 +1,21 @@
+# RUTA: .eslintignore
+
+# Dependencias y Artefactos de Build
+node_modules
+dist
+tmp
+coverage
+
+# Archivos de Configuración (no necesitan linting)
+.verdaccio
+.vscode
+
+# Datos
+data
+
+# Infraestructura Local
+supabase
+prisma
+
+# Reportes Generados
+reports

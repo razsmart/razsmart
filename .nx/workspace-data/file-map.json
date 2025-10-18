@@ -1,0 +1,700 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.6.5",
+  "pathMappings": {
+    "@razsmart/shared/telemetry": [
+      "libs/shared/telemetry/src/index.ts"
+    ],
+    "@razsmart/shared/types": [
+      "libs/shared/types/src/index.ts"
+    ],
+    "@razsmart/tools": [
+      "libs/tools/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        },
+        "build": {
+          "targetName": "build",
+          "configName": "tsconfig.lib.json",
+          "buildDepsName": "build-deps",
+          "watchDepsName": "watch-deps"
+        }
+      }
+    },
+    {
+      "name": "@nx/webpack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps",
+        "serveStaticTargetName": "serve-static"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [],
+    "projectFileMap": {
+      "types": [
+        {
+          "file": "libs/shared/types/README.md",
+          "hash": "11044687697001944704"
+        },
+        {
+          "file": "libs/shared/types/eslint.config.mjs",
+          "hash": "10511035923162149759",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/shared/types/jest.config.ts",
+          "hash": "12788551170805114606"
+        },
+        {
+          "file": "libs/shared/types/package.json",
+          "hash": "6681182882279544386",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/shared/types/project.json",
+          "hash": "14296536466201983651"
+        },
+        {
+          "file": "libs/shared/types/src/index.ts",
+          "hash": "1748383720051645230"
+        },
+        {
+          "file": "libs/shared/types/src/lib/types.spec.ts",
+          "hash": "7161206383599650927"
+        },
+        {
+          "file": "libs/shared/types/src/lib/types.ts",
+          "hash": "5476929482655057349"
+        },
+        {
+          "file": "libs/shared/types/tsconfig.json",
+          "hash": "9505886339790543345"
+        },
+        {
+          "file": "libs/shared/types/tsconfig.lib.json",
+          "hash": "5554291030212586824"
+        },
+        {
+          "file": "libs/shared/types/tsconfig.spec.json",
+          "hash": "2037337966284968602"
+        }
+      ],
+      "tools": [
+        {
+          "file": "libs/tools/README.md",
+          "hash": "5453568827071441356"
+        },
+        {
+          "file": "libs/tools/eslint.config.mjs",
+          "hash": "4313095032450400554",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/tools/jest.config.ts",
+          "hash": "14848099921529348919"
+        },
+        {
+          "file": "libs/tools/package.json",
+          "hash": "5971502641021689920",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/tools/project.json",
+          "hash": "12245560078836109949"
+        },
+        {
+          "file": "libs/tools/src/index.ts",
+          "hash": "15753941481085060538"
+        },
+        {
+          "file": "libs/tools/src/lib/check-connection-local.ts",
+          "hash": "17056591498636179443",
+          "deps": [
+            "npm:@prisma/client"
+          ]
+        },
+        {
+          "file": "libs/tools/src/lib/dump-data-local.ts",
+          "hash": "7805653020512091609",
+          "deps": [
+            "npm:@prisma/client"
+          ]
+        },
+        {
+          "file": "libs/tools/src/lib/extract-schema-local.ts",
+          "hash": "15030199931167226335"
+        },
+        {
+          "file": "libs/tools/tsconfig.json",
+          "hash": "12834038490315927699"
+        },
+        {
+          "file": "libs/tools/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        },
+        {
+          "file": "libs/tools/tsconfig.spec.json",
+          "hash": "6622138706846345436"
+        }
+      ],
+      "@razsmart/source": [
+        {
+          "file": ".docs/000-project-razsmart-manifesto.md",
+          "hash": "10919419652900354788"
+        },
+        {
+          "file": ".docs/001-Manifesto-IA-Pilares-Operativos.md",
+          "hash": "12422236501826545193"
+        },
+        {
+          "file": ".docs/003-Manifesto-Aparato-Types.md",
+          "hash": "16631700622398547200"
+        },
+        {
+          "file": ".docs/004-Manifesto-Creacion-Aparatos.md",
+          "hash": "10306193920047695292"
+        },
+        {
+          "file": ".docs/005-manifesto-dados-receita-federal.md",
+          "hash": "3168108587874072004"
+        },
+        {
+          "file": ".docs/006-Manifesto-Aparato-Telemetry.md",
+          "hash": "2580036516449488089"
+        },
+        {
+          "file": ".docs/007-manifiesto-interoperatividad-razgeo-razsmart.md",
+          "hash": "10550678735205316446"
+        },
+        {
+          "file": ".docs/008-Manifesto-Scripts-Soberanos-Supabase.md",
+          "hash": "8584474332529862756"
+        },
+        {
+          "file": ".docs/comandos-creacion-aparatos-nx.md",
+          "hash": "9987896334623709982"
+        },
+        {
+          "file": ".env.local",
+          "hash": "759648229460054695"
+        },
+        {
+          "file": ".github/workflows/ci.yml",
+          "hash": "4934575014282992023"
+        },
+        {
+          "file": ".gitignore",
+          "hash": "18435103667633526488"
+        },
+        {
+          "file": ".prettierignore",
+          "hash": "14688272390704683536"
+        },
+        {
+          "file": ".prettierrc",
+          "hash": "16267754514737964994"
+        },
+        {
+          "file": ".verdaccio/config.yml",
+          "hash": "300035921567345902"
+        },
+        {
+          "file": ".vscode/extensions.json",
+          "hash": "2538871693405004404"
+        },
+        {
+          "file": ".vscode/launch.json",
+          "hash": "6565915648993164816"
+        },
+        {
+          "file": ".vscode/settings.json",
+          "hash": "3280855875327286678"
+        },
+        {
+          "file": "README.md",
+          "hash": "17316854297659836371"
+        },
+        {
+          "file": "error.log",
+          "hash": "13790753209625932028"
+        },
+        {
+          "file": "eslint.config.mjs",
+          "hash": "10770449096712831357",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "jest.config.ts",
+          "hash": "6870352021923392442",
+          "deps": [
+            "npm:jest",
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "jest.preset.js",
+          "hash": "9430166341120122740",
+          "deps": [
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "nx.json",
+          "hash": "1009281024843183032"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "12782038641270523191"
+        },
+        {
+          "file": "package.json",
+          "hash": "7958992385537815336",
+          "deps": [
+            "npm:@eslint/js",
+            "npm:@nx/esbuild",
+            "npm:@nx/eslint",
+            "npm:@nx/eslint-plugin",
+            "npm:@nx/express",
+            "npm:@nx/jest",
+            "npm:@nx/js",
+            "npm:@nx/node",
+            "npm:@nx/web",
+            "npm:@nx/webpack",
+            "npm:@pmmmwh/react-refresh-webpack-plugin",
+            "npm:@svgr/webpack",
+            "npm:@swc-node/register",
+            "npm:@swc/core",
+            "npm:@swc/helpers",
+            "npm:@types/express",
+            "npm:@types/jest",
+            "npm:@types/node",
+            "npm:esbuild",
+            "npm:eslint",
+            "npm:eslint-config-prettier",
+            "npm:execa",
+            "npm:jest",
+            "npm:jest-environment-node",
+            "npm:jest-util",
+            "npm:jsonc-eslint-parser",
+            "npm:nx",
+            "npm:prettier",
+            "npm:prisma",
+            "npm:react-refresh",
+            "npm:ts-jest",
+            "npm:ts-node",
+            "npm:tslib",
+            "npm:typescript",
+            "npm:typescript-eslint",
+            "npm:verdaccio",
+            "npm:webpack-cli"
+          ]
+        },
+        {
+          "file": "packages/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/etl-staging/src/app/config.service.ts",
+          "hash": "12448226520755150598",
+          "deps": [
+            "npm:zod",
+            "npm:dotenv@16.4.7"
+          ]
+        },
+        {
+          "file": "packages/etl-staging/src/main.ts",
+          "hash": "10739976070760998760"
+        },
+        {
+          "file": "pnpm-lock.yaml",
+          "hash": "6159282596000235381"
+        },
+        {
+          "file": "pnpm-workspace.yaml",
+          "hash": "16854149743543230676"
+        },
+        {
+          "file": "prisma/schema.prisma",
+          "hash": "8051960742182358056"
+        },
+        {
+          "file": "project.json",
+          "hash": "8593897579912106948"
+        },
+        {
+          "file": "supabase/.branches/_current_branch",
+          "hash": "5322843316632772325"
+        },
+        {
+          "file": "supabase/.temp/cli-latest",
+          "hash": "10367692689400014697"
+        },
+        {
+          "file": "supabase/config.toml",
+          "hash": "588077434169024663"
+        },
+        {
+          "file": "tsconfig.base.json",
+          "hash": "18400587549886551762"
+        },
+        {
+          "file": "tsconfig.json",
+          "hash": "5250560633421202443"
+        }
+      ],
+      "csv-sampler-script": [
+        {
+          "file": "data/package.json",
+          "hash": "3763654592088799768"
+        },
+        {
+          "file": "data/process.js",
+          "hash": "8109978011157857580"
+        },
+        {
+          "file": "data/sample-csvs/Imunes_e_Isentas.csv",
+          "hash": "14935680464645051168"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2018.csv",
+          "hash": "12396331110282416745"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2019.csv",
+          "hash": "14753766910891999639"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2020.csv",
+          "hash": "7223208071327440605"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2021.csv",
+          "hash": "15430634111467213701"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2022.csv",
+          "hash": "3914458448633863002"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Presumido 2023.csv",
+          "hash": "9455979749884785205"
+        },
+        {
+          "file": "data/sample-csvs/Lucro Real.csv",
+          "hash": "5129142361464746654"
+        },
+        {
+          "file": "data/sample-csvs/cnaes-utf-8.csv",
+          "hash": "7636555643411127581"
+        },
+        {
+          "file": "data/sample-csvs/cnaes.csv",
+          "hash": "13486228058250741510"
+        },
+        {
+          "file": "data/sample-csvs/empresas-0.csv",
+          "hash": "10227467443405826454"
+        },
+        {
+          "file": "data/sample-csvs/empresas-1.csv",
+          "hash": "6886638081537850159"
+        },
+        {
+          "file": "data/sample-csvs/empresas-2.csv",
+          "hash": "16424986269264017528"
+        },
+        {
+          "file": "data/sample-csvs/empresas-3.csv",
+          "hash": "12628127846014344182"
+        },
+        {
+          "file": "data/sample-csvs/empresas-4.csv",
+          "hash": "2510366348304212471"
+        },
+        {
+          "file": "data/sample-csvs/empresas-5.csv",
+          "hash": "7840582781661566631"
+        },
+        {
+          "file": "data/sample-csvs/empresas-6.csv",
+          "hash": "3700196787528194018"
+        },
+        {
+          "file": "data/sample-csvs/empresas-7.csv",
+          "hash": "472084305825854551"
+        },
+        {
+          "file": "data/sample-csvs/empresas-8.csv",
+          "hash": "10122826157326565355"
+        },
+        {
+          "file": "data/sample-csvs/empresas-9.csv",
+          "hash": "17206569005304108327"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-0.csv",
+          "hash": "14703771246032712794"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-1.csv",
+          "hash": "10964928112283014666"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-2.csv",
+          "hash": "15139496649706094102"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-3.csv",
+          "hash": "3515408452472383650"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-4.csv",
+          "hash": "3787909991331819521"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-5.csv",
+          "hash": "1569880912204047985"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-6.csv",
+          "hash": "8859811330361358509"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-7.csv",
+          "hash": "1658549153791691989"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-8.csv",
+          "hash": "10374611349413853406"
+        },
+        {
+          "file": "data/sample-csvs/estabelecimientos-9.csv",
+          "hash": "16733404171143990607"
+        },
+        {
+          "file": "data/sample-csvs/motivos.csv",
+          "hash": "4622596285326343328"
+        },
+        {
+          "file": "data/sample-csvs/municipios.csv",
+          "hash": "1183017208130856421"
+        },
+        {
+          "file": "data/sample-csvs/naturezas.csv",
+          "hash": "10965808502032603263"
+        },
+        {
+          "file": "data/sample-csvs/paises.csv",
+          "hash": "15559866623173313977"
+        },
+        {
+          "file": "data/sample-csvs/qualificacoes.csv",
+          "hash": "5431378571557452615"
+        },
+        {
+          "file": "data/sample-csvs/simples.csv",
+          "hash": "15977260549388039510"
+        },
+        {
+          "file": "data/sample-csvs/socios-0.csv",
+          "hash": "16423325177918763038"
+        },
+        {
+          "file": "data/sample-csvs/socios-1.csv",
+          "hash": "6576494646900658669"
+        },
+        {
+          "file": "data/sample-csvs/socios-2.csv",
+          "hash": "7826671846637956747"
+        },
+        {
+          "file": "data/sample-csvs/socios-3.csv",
+          "hash": "14795367151370377337"
+        },
+        {
+          "file": "data/sample-csvs/socios-4.csv",
+          "hash": "12613003562881312722"
+        },
+        {
+          "file": "data/sample-csvs/socios-5.csv",
+          "hash": "5474697182473264754"
+        },
+        {
+          "file": "data/sample-csvs/socios-6.csv",
+          "hash": "16841984559090513624"
+        },
+        {
+          "file": "data/sample-csvs/socios-7.csv",
+          "hash": "11366185532426257692"
+        },
+        {
+          "file": "data/sample-csvs/socios-8.csv",
+          "hash": "5799943609863077309"
+        },
+        {
+          "file": "data/sample-csvs/socios-9.csv",
+          "hash": "5362388127926034886"
+        }
+      ],
+      "apps-e2e": [
+        {
+          "file": "packages/apps-e2e/eslint.config.mjs",
+          "hash": "2624537849564014525"
+        },
+        {
+          "file": "packages/apps-e2e/jest.config.ts",
+          "hash": "2852836590137188223"
+        },
+        {
+          "file": "packages/apps-e2e/project.json",
+          "hash": "16507944074518524561"
+        },
+        {
+          "file": "packages/apps-e2e/src/apps/apps.spec.ts",
+          "hash": "11532278082259401406"
+        },
+        {
+          "file": "packages/apps-e2e/src/test-setup.ts",
+          "hash": "12277343883897675151"
+        },
+        {
+          "file": "packages/apps-e2e/tsconfig.json",
+          "hash": "15443990093475294480"
+        },
+        {
+          "file": "packages/apps-e2e/tsconfig.spec.json",
+          "hash": "14954872453723519891"
+        }
+      ],
+      "telemetry": [
+        {
+          "file": "libs/shared/telemetry/README.md",
+          "hash": "10130052931298168382"
+        },
+        {
+          "file": "libs/shared/telemetry/eslint.config.mjs",
+          "hash": "10511035923162149759",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/shared/telemetry/jest.config.ts",
+          "hash": "304332990765015864"
+        },
+        {
+          "file": "libs/shared/telemetry/package.json",
+          "hash": "10618043836975941091",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/shared/telemetry/project.json",
+          "hash": "17904726552670756677"
+        },
+        {
+          "file": "libs/shared/telemetry/src/index.ts",
+          "hash": "1080718483633185595"
+        },
+        {
+          "file": "libs/shared/telemetry/src/lib/telemetry.spec.ts",
+          "hash": "17287383109106912831"
+        },
+        {
+          "file": "libs/shared/telemetry/src/lib/telemetry.ts",
+          "hash": "17263004619553283950"
+        },
+        {
+          "file": "libs/shared/telemetry/tsconfig.json",
+          "hash": "9505886339790543345"
+        },
+        {
+          "file": "libs/shared/telemetry/tsconfig.lib.json",
+          "hash": "5554291030212586824"
+        },
+        {
+          "file": "libs/shared/telemetry/tsconfig.spec.json",
+          "hash": "2037337966284968602"
+        }
+      ],
+      "apps": [
+        {
+          "file": "packages/apps/eslint.config.mjs",
+          "hash": "2624537849564014525"
+        },
+        {
+          "file": "packages/apps/jest.config.ts",
+          "hash": "6607153233614944444"
+        },
+        {
+          "file": "packages/apps/project.json",
+          "hash": "10096963364354790586"
+        },
+        {
+          "file": "packages/apps/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "packages/apps/src/main.ts",
+          "hash": "1769695778783855813"
+        },
+        {
+          "file": "packages/apps/tsconfig.app.json",
+          "hash": "11137898450640994363"
+        },
+        {
+          "file": "packages/apps/tsconfig.json",
+          "hash": "3490524966360018312"
+        },
+        {
+          "file": "packages/apps/tsconfig.spec.json",
+          "hash": "6622138706846345436"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "2485166260818022266"
+}

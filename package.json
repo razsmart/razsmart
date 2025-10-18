@@ -1,15 +1,19 @@
 {
   "name": "@razsmart/source",
-  "version": "0.0.0",
-  "license": "MIT",
-  "scripts": {},
-  "private": true,
-  "dependencies": {
-    "@prisma/client": "^6.17.1",
-    "axios": "^1.6.0",
-    "express": "^4.21.2",
-    "fast-csv": "^5.0.5",
-    "zod": "^4.1.12"
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+
+  "scripts": {
+    "start": "nx serve",
+    "build": "nx build",
+    "test": "nx test",
+    "lint": "nx lint",
+    "graph": "nx graph",
+    "//--- SCRIPTS SOBERANOS DE DIAGNÓSTICO ---//": "",
+    "supabase:local:connect": "nx run tools:check-connection-local",
+    "supabase:local:schema": "nx run tools:extract-schema-local",
+    "supabase:local:dump": "nx run tools:dump-data-local",
+    "supabase:local:report": "pnpm supabase:local:connect && pnpm supabase:local:schema && pnpm supabase:local:dump"
   },
   "devDependencies": {
     "@eslint/js": "^9.8.0",
